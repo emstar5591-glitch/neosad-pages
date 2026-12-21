@@ -453,19 +453,19 @@ html.js .rv.in{opacity:1;transform:none}
     <div class="wrap">
       <div>
         <p class="eb">CPA 광고 <small>퍼포먼스 대행 · 문의 확보 · 매일 최적화</small></p>
-        <h1 id="h1" style="margin-top:26px"><span class="sr-only">광고비는 매달 나가는데, 문의는 왜 그대로일까요?</span>
-          <span class="hl1" aria-hidden="true">광고비는 매달 나가는데,</span>
-          <span class="hl1" aria-hidden="true">문의는 왜</span>
-          <span class="hl1 hb" aria-hidden="true"><span class="br">[</span><span class="word" id="hWord">그대로일까요?</span><span class="br">]</span></span></h1>
-        <p class="ds">예산 문제가 아닙니다.<br>소재·타깃·랜딩 중 한 곳이 새고 있어서입니다.</p>
-        <a class="btn" href="/#contact">광고 누수 구간 무료 점검</a>
+        <h1 id="h1" style="margin-top:26px"><span class="sr-only">광고비가 아니라, 신청 1건당 비용을 보셔야 합니다</span>
+          <span class="hl1" aria-hidden="true">광고비가 아니라,</span>
+          <span class="hl1" aria-hidden="true">신청 1건당 비용을</span>
+          <span class="hl1 hb" aria-hidden="true"><span class="br">[</span><span class="word" id="hWord">보셔야 합니다</span><span class="br">]</span></span></h1>
+        <p class="ds">같은 예산에서 신청 단가를 낮추는 것이 CPA 광고입니다.<br>소재·타깃·상담 연결, 세 곳에서 단가가 갈립니다.</p>
+        <a class="btn" href="/#contact">신청 단가 무료 진단</a>
       </div>
       <div class="vs" id="vs" aria-hidden="true">
         <div class="vwin" id="vwin">
           <p class="ckt">하나라도 해당되면,<br><em>지금 광고 점검이 필요합니다</em></p>
           <ul class="ck" id="ck">
             <li><i></i>이미지 + 잠재고객 양식으로 광고한다</li>
-            <li><i></i>광고비는 그대로인데 문의가 줄었다</li>
+            <li><i></i>상담률이 떨어진다</li>
             <li><i></i>광고 영상이 석 달째 그대로다</li>
             <li><i></i>대행사 답변이 늘 “기다려 보세요”다</li>
           </ul>
@@ -514,9 +514,9 @@ html.js .rv.in{opacity:1;transform:none}
             <div class="ops-im"><img src="/cpa/img/ops-meta.jpg" width="1000" height="276" alt="광고 관리자 화면 예시(모자이크 처리)" loading="lazy"></div>
             <p>광고 관리자에서 타깃·예산·시간대별 지표를 확인하고 조정합니다.</p></div>
           <div class="ops-p" role="tabpanel" id="op3" aria-labelledby="ot3">
-            <div class="ops-im"><img src="/cpa/img/ops-book.jpg" width="1000" height="474" alt="예약 관리 화면 예시(모자이크 처리)" loading="lazy"></div>
+            <div class="ops-im"><img src="/cpa/img/ops-book.jpg" width="1200" height="646" alt="예약 관리 화면 예시(개인정보 가림 처리)" loading="lazy"></div>
             <p>문의마다 유입 경로·소재를 기록하고 예약 확정·부재·노쇼 등 결과를 확인합니다.</p></div>
-          <p class="ops-n">※ 광고주 식별 정보는 모자이크 처리했습니다.</p>
+          <p class="ops-n">※ 광고주 식별 정보는 가리거나 모자이크 처리했습니다.</p>
         </div>
       </div>
     </div>
@@ -601,7 +601,7 @@ html.js .rv.in{opacity:1;transform:none}
   btn.addEventListener('click',function(){userPaused=!userPaused;root.classList.toggle('anim-paused',userPaused);btn.textContent=userPaused?'화면 효과 재생':'화면 효과 일시정지'});
   function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
   async function wait(ms){var t=0;while(t<ms){await sleep(40);if(!userPaused)t+=40}}
-  var word=document.getElementById('hWord'),W='그대로일까요?';
+  var word=document.getElementById('hWord'),W='보셔야 합니다';
   (async function(){word.textContent='';await wait(900);
     while(true){for(var k=1;k<=W.length;k++){word.textContent=W.slice(0,k);await wait(150)}
       await wait(4200);for(var k=W.length-1;k>=0;k--){word.textContent=W.slice(0,k);await wait(70)}await wait(600)}})();

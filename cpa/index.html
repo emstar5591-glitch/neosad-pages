@@ -430,6 +430,21 @@ html.js .rv.in{opacity:1;transform:none}
 .faq p{padding:0 0 24px;color:#4a4f6b;line-height:1.7;max-width:46em}
 @media (max-width:1000px){.free2{grid-template-columns:1fr}.steps4,.kcards.k4{grid-template-columns:repeat(2,1fr)}.vs{height:auto;padding:8px 0}}
 @media (max-width:620px){.steps4,.kcards.k4{grid-template-columns:1fr}.rcpt{transform:none}}
+.vwin{position:relative;width:min(100%,500px);padding:46px 26px 22px 40px;border-radius:14px;background:#fdfdff;background-image:linear-gradient(90deg,transparent 33px,#ffd6d6 33px,#ffd6d6 35px,transparent 35px);border:1px solid #e6e8f2}
+.vwin::before{content:"";position:absolute;left:50%;top:-20px;width:44px;height:44px;margin-left:-22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#8fb0ff 0 18%,#4a74e8 45%,#2a4fb8 100%);box-shadow:0 8px 14px rgba(20,30,90,.35)}
+.ckt{margin-bottom:4px}
+.ck{gap:0}
+.ck li{gap:10px;padding:17px 0;border:0;border-bottom:1px solid #eef0f8;border-radius:0;background:transparent;font-size:16px;line-height:1.4}
+.ck li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:currentColor}
+.ck li::after{content:"";order:1;flex:1;min-width:14px;border-bottom:1.5px dotted #b9bdd2;transform:translateY(5px)}
+.ck li span{order:0}.ck li b{font-weight:800;color:#0b4bc2}
+.ck li:not(.on) b{color:#8a8fa8}
+.ck li i{order:2;width:26px;height:26px;border:2px solid #2a2e4d;border-radius:3px;background:#fff;overflow:visible}
+.ck li i::after{left:4px;top:-8px;width:10px;height:22px;border-color:#e0253a;border-width:0 4px 4px 0;transform:rotate(40deg) scale(0);transform-origin:bottom left}
+.ck li.on{border-color:#eef0f8}
+.ck li.on i{background:#fff;border-color:#2a2e4d}
+.ck li.on i::after{transform:rotate(40deg) scale(1)}
+@media (max-width:560px){.vwin{padding:42px 16px 18px 30px;background-image:linear-gradient(90deg,transparent 23px,#ffd6d6 23px,#ffd6d6 25px,transparent 25px)}.ck li{font-size:14.5px;padding:15px 0}}
 </style>
 <link rel="icon" href="/favicon.png" type="image/png"><link rel="icon" href="/favicon.ico" sizes="48x48">
 <script type="text/javascript">
@@ -468,10 +483,10 @@ html.js .rv.in{opacity:1;transform:none}
         <div class="vwin" id="vwin">
           <p class="ckt">하나라도 해당되면,<br><em>지금 광고 점검이 필요합니다</em></p>
           <ul class="ck" id="ck">
-            <li><i></i>이미지 + 잠재고객 양식으로 광고한다</li>
-            <li><i></i>상담률이 떨어진다</li>
-            <li><i></i>광고 영상이 석 달째 그대로다</li>
-            <li><i></i>대행사 답변이 늘 “기다려 보세요”다</li>
+            <li><i></i><span><b>이미지 + 잠재고객 양식</b>으로 광고한다</span></li>
+            <li><i></i><span><b>상담률이 떨어진다</b></span></li>
+            <li><i></i><span>광고 영상이 <b>석 달째 그대로</b>다</span></li>
+            <li><i></i><span>대행사 답변이 늘 <b>“기다려 보세요”</b>다</span></li>
           </ul>
           <div class="ckf">네오스애드가 새는 곳부터 짚어 드립니다</div>
           <div class="ckw"><span>소재 제작 무료</span><span>매일 최적화</span><span>업종별 소재 제작</span></div>

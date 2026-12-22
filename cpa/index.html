@@ -271,25 +271,27 @@ h2{font-size:clamp(28px,3.4vw,44px);line-height:1.25;letter-spacing:-.035em;font
 @keyframes mq{to{transform:translateX(-50%)}}
 @media (max-width:1000px){.mq-i img{width:112px}.mq-h,.mq-n{padding-inline:20px}}
 @media (prefers-reduced-motion:reduce){.mq-t{animation:none}.mq-v{overflow-x:auto}.mq-g[aria-hidden]{display:none}}
-.ops{display:grid;grid-template-columns:5fr 7fr;gap:28px;margin-top:44px;align-items:stretch}
-.ops-l{display:flex;flex-direction:column;gap:12px}
-.ops-t{display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start;text-align:left;padding:18px 20px;border-radius:22px;border:0;background:transparent;color:#9aa3d4;font:inherit;cursor:pointer;transition:background .3s,color .3s}
-.ops-t i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#2b3070;color:#fff;font-style:normal;font-weight:800;font-size:20px}
-.ops-t b{font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1.4}
-.ops-t small{display:none;margin-top:6px;font-size:14.5px;font-weight:500;line-height:1.65;color:var(--muted);letter-spacing:0}
-.ops-t.on{background:#fff;color:var(--text)}.ops-t.on i{background:linear-gradient(135deg,var(--blue),var(--violet))}.ops-t.on small{display:block}
-.ops-t:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
-.ops-r{position:relative;display:flex;flex-direction:column;justify-content:center;padding:28px;border-radius:26px;background:#fff;color:var(--text);min-height:480px}
-.ops-p{display:none;flex-direction:column;gap:18px;justify-content:center;flex:1}
-.ops-p.on{display:flex;animation:opsin .5s ease}
-.ops-p p{font-size:15px;font-weight:600;line-height:1.6;color:var(--text)}
-.ops-th{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.ops-th img,.ops-im img{display:block;width:100%;height:auto;border-radius:14px;background:#eef0f8}
-.ops-th img{aspect-ratio:9/16;object-fit:cover}
-.ops-n{margin-top:14px;font-size:12.5px;color:#8a8fa8;font-weight:500}
-@keyframes opsin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-@media (max-width:1000px){.ops{grid-template-columns:1fr}.ops-r{min-height:0}}
-@media (prefers-reduced-motion:reduce){.ops-p{display:flex;animation:none;margin-bottom:22px}.ops-t small{display:block}}
+.hero .hs{font-weight:800}
+.hchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.hchips a{padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:14px;font-weight:700;color:#e8eaff}
+.vs3 .lead{margin-top:10px;color:var(--muted);font-size:18px}
+.vcs{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px}
+.vc{background:#fff;border:1px solid #e3e6f2;border-radius:26px;overflow:hidden;box-shadow:0 18px 44px -24px rgba(20,22,43,.25)}
+.vc h3{display:flex;align-items:center;gap:12px;padding:22px 28px;background:#2a2e4d;color:#fff;font-size:22px;font-weight:800;letter-spacing:-.03em}.vc h3 svg{width:28px;height:28px}
+.vc ul{list-style:none;margin:0;padding:8px 28px 14px}.vc li{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid #eceef7}.vc li:last-child{border:0}
+.vi{display:grid;place-items:center;flex:0 0 52px;width:52px;height:52px;border-radius:50%;background:#e4e8ff;color:#3f4ed6}
+.vc small{display:block;font-size:13px;font-weight:700;color:#8a8fa8}.vc b{display:block;margin-top:3px;font-size:18px;font-weight:800;letter-spacing:-.03em;color:var(--text);line-height:1.4}
+.vsb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#fff;border:2px solid #cfd3e8;font-size:14px;font-weight:800;color:#5b6078}
+.lp3 h2{text-align:center}
+.lp{position:relative;max-width:980px;height:560px;margin:34px auto 0}
+.lp:before{content:"";position:absolute;left:50%;top:50%;width:420px;height:420px;margin:-210px 0 0 -210px;border:4px solid #c9d0f5;border-radius:50%}
+.lpc{position:absolute;left:50%;top:50%;width:230px;height:230px;margin:-115px 0 0 -115px;border-radius:50%;background:#0f1238;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.lpc b{font-size:26px;font-weight:800}.lpc small{font-size:15px;font-weight:600;color:#46d9ff}
+.ln{position:absolute;display:flex;align-items:center;gap:16px}.ln b{display:block;font-size:22px;font-weight:800;color:var(--text)}.ln small{display:block;margin-top:4px;font-size:15px;font-weight:500;color:var(--muted);max-width:230px;line-height:1.5}
+.ln>div{background:#fff;padding:2px 10px;border-radius:10px}
+.ni{display:grid;place-items:center;flex:0 0 92px;width:92px;height:92px;border-radius:50%;background:#fff;border:1px solid #e3e6f2;box-shadow:0 12px 28px -10px rgba(20,22,43,.3);color:#3f4ed6}.ni svg{width:40px;height:40px}
+.n1{left:calc(50% - 46px);top:calc(50% - 256px)}.n2{left:calc(50% + 164px);top:calc(50% - 46px)}.n3{left:calc(50% - 46px);top:calc(50% + 164px)}.n4{right:calc(50% + 164px);top:calc(50% - 46px);flex-direction:row-reverse;text-align:right}
+@media (max-width:1000px){.vcs{grid-template-columns:1fr;gap:34px}.lp{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:14px}.lp:before{display:none}.lpc{position:static;margin:0 auto 6px;grid-column:1/-1;width:190px;height:190px}.ln{position:static;flex-direction:row!important;text-align:left!important;padding:16px;border:1px solid #e3e6f2;border-radius:20px;background:#fff}.ni{flex-basis:56px;width:56px;height:56px}.ni svg{width:28px;height:28px}.ln b{font-size:18px}.ln small{font-size:13.5px}}
+@media (max-width:560px){.lp{grid-template-columns:1fr}.vc h3{font-size:19px;padding:18px 20px}.vc ul{padding:6px 20px 10px}.vc b{font-size:16.5px}}
 html.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 html.js .rv.in{opacity:1;transform:none}
 .anim-paused *,.anim-paused *::before,.anim-paused *::after{animation-play-state:paused!important}
@@ -453,12 +455,14 @@ html.js .rv.in{opacity:1;transform:none}
     <div class="wrap">
       <div>
         <p class="eb">CPA 광고 <small>퍼포먼스 대행 · 문의 확보 · 매일 최적화</small></p>
-        <h1 id="h1" style="margin-top:26px"><span class="sr-only">광고비가 아니라, 신청 1건당 비용을 보셔야 합니다</span>
-          <span class="hl1" aria-hidden="true">광고비가 아니라,</span>
-          <span class="hl1" aria-hidden="true">신청 1건당 비용을</span>
-          <span class="hl1 hb" aria-hidden="true"><span class="br">[</span><span class="word" id="hWord">보셔야 합니다</span><span class="br">]</span></span></h1>
+        <h1 id="h1" style="margin-top:26px"><span class="sr-only">계약률 높은 질 좋은 DB를 찾고 있다면? 정답은 DB마케팅 전문 네오스애드 입니다</span>
+          <span class="hl1" aria-hidden="true">계약률 높은 질 좋은 DB를</span>
+          <span class="hl1" aria-hidden="true">찾고 있다면?</span>
+          <span class="hl1" aria-hidden="true" style="margin-top:.35em">정답은 DB마케팅 전문</span>
+          <span class="hl1 hb" aria-hidden="true"><span class="br">[</span><span class="word" id="hWord">네오스애드</span><span class="br">]</span><span class="hs"> 입니다</span></span></h1>
         <p class="ds">같은 예산에서 신청 단가를 낮추는 것이 CPA 광고입니다.<br>소재·타깃·상담 연결, 세 곳에서 단가가 갈립니다.</p>
         <a class="btn" href="/#contact">신청 단가 무료 진단</a>
+        <div class="hchips" aria-label="운영 업종"><a href="/#contact">개인회생</a><a href="/#contact">정책자금</a><a href="/#contact">장기렌트</a><a href="/#contact">정수기 렌탈</a><a href="/#contact">창업</a><a href="/#contact">병의원</a><a href="/#contact">보험</a></div>
       </div>
       <div class="vs" id="vs" aria-hidden="true">
         <div class="vwin" id="vwin">
@@ -477,9 +481,16 @@ html.js .rv.in{opacity:1;transform:none}
     <button class="vctl" id="vctl" type="button">화면 효과 일시정지</button>
   </section>
 
+  <section class="sec vs3" id="cmp" aria-labelledby="cmp-h">
+    <div class="wrap">
+      <div class="rv"><h2 id="cmp-h">운영 구조, 이렇게 다릅니다</h2><p class="lead">사업 상황에 맞는 방식을 선택하시기 바랍니다.</p></div>
+      <div class="vcs rv"><article class="vc"><h3><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12h22l20 20-20 20-22-20z"/><circle cx="23" cy="23" r="3" fill="currentColor"/></svg>액션당 과금형</h3><ul><li><span class="vi"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="20"/><path d="M32 21v22M25 27h14M25 37h14"/></svg></span><div><small>과금 기준</small><b>액션 1건당 단가 × 수량</b></div></li><li><span class="vi"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="13"/><circle cx="32" cy="32" r="4" fill="currentColor"/><path d="M32 8v9M32 47v9M8 32h9M47 32h9M15 15l7 7M42 42l7 7M49 15l-7 7M22 42l-7 7"/></svg></span><div><small>광고 운영</small><b>공급 업체가 운영</b></div></li><li><span class="vi"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="14" width="44" height="36" rx="7"/><path d="M27 23v18l15-9z" fill="currentColor"/></svg></span><div><small>업종별 영상, 랜딩 신규 제작</small><b>업체가 정한 형식 사용</b></div></li><li><span class="vi"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 52h40"/><rect x="16" y="30" width="9" height="18" rx="2" fill="currentColor"/><rect x="28" y="18" width="9" height="30" rx="2" fill="currentColor"/><rect x="40" y="8" width="9" height="40" rx="2" fill="currentColor"/></svg></span><div><small>보고 기준</small><b>확보한 수량 중심</b></div></li><li><span class="vi"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="11"/><circle cx="32" cy="32" r="3" fill="currentColor"/></svg></span><div><small>적합한 경우</small><b>단기간 수량 확보가 목적</b></div></li></ul></article><span class="vsb" aria-hidden="true">VS</span><article class="vc"><h3><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="16" width="44" height="32" rx="9"/><path d="M22 32l7 7 13-14"/></svg>운영 대행형</h3><ul><li><span class="vi"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="20"/><path d="M32 21v22M25 27h14M25 37h14"/></svg></span><div><small>과금 기준</small><b>광고비 + 대행 수수료</b></div></li><li><span class="vi"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="13"/><circle cx="32" cy="32" r="4" fill="currentColor"/><path d="M32 8v9M32 47v9M8 32h9M47 32h9M15 15l7 7M42 42l7 7M49 15l-7 7M22 42l-7 7"/></svg></span><div><small>광고 운영</small><b>신청당 비용 기준으로 매일 조정</b></div></li><li><span class="vi"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="14" width="44" height="36" rx="7"/><path d="M27 23v18l15-9z" fill="currentColor"/></svg></span><div><small>업종별 영상, 랜딩 신규 제작</small><b>업종별로 직접 신규 제작</b></div></li><li><span class="vi"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 52h40"/><rect x="16" y="30" width="9" height="18" rx="2" fill="currentColor"/><rect x="28" y="18" width="9" height="30" rx="2" fill="currentColor"/><rect x="40" y="8" width="9" height="40" rx="2" fill="currentColor"/></svg></span><div><small>보고 기준</small><b>신청당 비용·상담 연결 중심</b></div></li><li><span class="vi"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="11"/><circle cx="32" cy="32" r="3" fill="currentColor"/></svg></span><div><small>적합한 경우</small><b>장기 운영·비용 관리가 목적</b></div></li></ul></article></div>
+    </div>
+  </section>
+
   <section class="sec" aria-labelledby="w-h">
     <div class="wrap">
-      <div class="rv"><p style="font-size:18px;color:var(--muted)">CPA(신청당 비용)는,</p><h2 id="w-h"><span class="hl">이 세 가지</span>에서 갈립니다</h2></div>
+      <div class="rv"><h2 id="w-h">잘하는 DB마케팅 대행사는<br><span class="hl">네오스애드</span> 입니다</h2></div>
       <div class="pcards">
         <article class="pc dk rv"><h3>01. 업종별로 새로 만드는<br>광고 소재</h3><p>업종만 바꾼 템플릿 영상은 쓰지 않습니다. 고객이 실제로 검색하고 고민하는 말로 영상과 랜딩을 만듭니다.</p>
           <svg viewBox="0 0 150 150" aria-hidden="true"><rect x="22" y="26" width="64" height="98" rx="12" fill="none" stroke="#7a5cff" stroke-width="8"/><rect x="64" y="40" width="64" height="98" rx="12" fill="#161b5c" stroke="#46d9ff" stroke-width="8"/></svg></article>
@@ -496,29 +507,10 @@ html.js .rv.in{opacity:1;transform:none}
     </div>
   </section>
 
-  <section class="st dkb" id="cmp" aria-labelledby="cmp-h">
+  <section class="sec lp3" id="loop" aria-labelledby="lp-h">
     <div class="wrap">
-      <div class="rv"><span class="no">진행 방식</span><h2 id="cmp-h">네오스애드는<br>이렇게 진행합니다</h2>
-        <p class="lead">집행이 시작된 이후에도 아래 세 가지를 반복해서 점검합니다.</p></div>
-      <div class="ops rv" id="ops">
-        <div class="ops-l" role="tablist" aria-label="진행 방식">
-          <button type="button" class="ops-t on" role="tab" id="ot1" aria-controls="op1" aria-selected="true"><i>1</i><b>소재 지속 교체<small>반응이 떨어지면 새 소재를 제작해 교체합니다.</small></b></button>
-          <button type="button" class="ops-t" role="tab" id="ot2" aria-controls="op2" aria-selected="false"><i>2</i><b>매일 조정<small>타깃·예산·시간대를 매일 확인하고 조정합니다.</small></b></button>
-          <button type="button" class="ops-t" role="tab" id="ot3" aria-controls="op3" aria-selected="false"><i>3</i><b>상담 연결 확인<small>신청이 실제 상담으로 이어졌는지 확인하고, 문의 품질 기준으로 타깃을 조정합니다.</small></b></button>
-        </div>
-        <div class="ops-r">
-          <div class="ops-p on" role="tabpanel" id="op1" aria-labelledby="ot1">
-            <div class="ops-th"><img src="/cpa/img/law-2.jpg" width="300" height="533" alt="" loading="lazy"><img src="/cpa/img/car-1.jpg" width="300" height="533" alt="" loading="lazy"><img src="/cpa/img/policy-1.jpg" width="300" height="533" alt="" loading="lazy"></div>
-            <p>반응이 떨어진 소재는 같은 방향으로 늘리지 않고 새 소재로 교체합니다.</p></div>
-          <div class="ops-p" role="tabpanel" id="op2" aria-labelledby="ot2">
-            <div class="ops-im"><img src="/cpa/img/ops-meta.jpg" width="1000" height="276" alt="광고 관리자 화면 예시(모자이크 처리)" loading="lazy"></div>
-            <p>광고 관리자에서 타깃·예산·시간대별 지표를 확인하고 조정합니다.</p></div>
-          <div class="ops-p" role="tabpanel" id="op3" aria-labelledby="ot3">
-            <div class="ops-im"><img src="/cpa/img/ops-book.jpg" width="1200" height="646" alt="예약 관리 화면 예시(개인정보 가림 처리)" loading="lazy"></div>
-            <p>문의마다 유입 경로·소재를 기록하고 예약 확정·부재·노쇼 등 결과를 확인합니다.</p></div>
-          <p class="ops-n">※ 광고주 식별 정보는 가리거나 모자이크 처리했습니다.</p>
-        </div>
-      </div>
+      <div class="rv"><h2 id="lp-h">신청 수가 아니라,<br>신청당 비용으로 운영합니다</h2></div>
+      <div class="lp rv"><div class="lpc"><b>신청당 비용</b><small>매일 반복 점검</small></div><div class="ln n1"><span class="ni"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="12" width="44" height="40" rx="7"/><path d="M10 24h44M10 40h44M24 12v40M40 12v40"/></svg></span><div><b>소재</b><small>반응이 떨어진 소재는 교체합니다</small></div></div><div class="ln n2"><span class="ni"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="11"/><circle cx="32" cy="32" r="3" fill="currentColor"/></svg></span><div><b>타깃</b><small>연령·지역·시간대를 매일 조정합니다</small></div></div><div class="ln n3"><span class="ni"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="12" width="48" height="40" rx="7"/><path d="M8 24h48M18 34h20M18 43h12"/><circle cx="16" cy="18" r="2" fill="currentColor"/></svg></span><div><b>랜딩</b><small>첫 화면과 신청 폼의 이탈 구간을 점검합니다</small></div></div><div class="ln n4"><span class="ni"><svg viewBox="0 0 64 64" width="26" height="26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="18" y="8" width="28" height="48" rx="8"/><path d="M26 32l5 6 9-12"/></svg></span><div><b>상담 연결</b><small>신청이 상담으로 이어졌는지 확인합니다</small></div></div></div>
     </div>
   </section>
 
@@ -601,7 +593,7 @@ html.js .rv.in{opacity:1;transform:none}
   btn.addEventListener('click',function(){userPaused=!userPaused;root.classList.toggle('anim-paused',userPaused);btn.textContent=userPaused?'화면 효과 재생':'화면 효과 일시정지'});
   function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
   async function wait(ms){var t=0;while(t<ms){await sleep(40);if(!userPaused)t+=40}}
-  var word=document.getElementById('hWord'),W='보셔야 합니다';
+  var word=document.getElementById('hWord'),W='네오스애드';
   (async function(){word.textContent='';await wait(900);
     while(true){for(var k=1;k<=W.length;k++){word.textContent=W.slice(0,k);await wait(150)}
       await wait(4200);for(var k=W.length-1;k>=0;k--){word.textContent=W.slice(0,k);await wait(70)}await wait(600)}})();
@@ -614,16 +606,6 @@ html.js .rv.in{opacity:1;transform:none}
   var els=document.querySelectorAll('.rv,.cc,.pc');
   if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.18});els.forEach(function(e){io.observe(e)})}
   else els.forEach(function(e){e.classList.add('in')});
-})();
-(function(){var w=document.getElementById('ops');if(!w)return;var T=[].slice.call(w.querySelectorAll('.ops-t')),P=[].slice.call(w.querySelectorAll('.ops-p')),n=0,tm=null,vis=false,hov=false;
-function go(i){n=i;T.forEach(function(b,j){var o=j===i;b.classList.toggle('on',o);b.setAttribute('aria-selected',o?'true':'false')});P.forEach(function(p,j){p.classList.toggle('on',j===i)})}
-function stop(){if(tm){clearInterval(tm);tm=null}}
-function run(){stop();if(vis&&!hov)tm=setInterval(function(){go((n+1)%3)},5000)}
-T.forEach(function(b,j){b.addEventListener('click',function(){go(j);run()})});
-w.addEventListener('mouseenter',function(){hov=true;stop()});w.addEventListener('mouseleave',function(){hov=false;run()});
-w.addEventListener('focusin',function(){hov=true;stop()});w.addEventListener('focusout',function(){hov=false;run()});
-if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-if('IntersectionObserver' in window){new IntersectionObserver(function(es){vis=es[0].isIntersecting;run()},{threshold:.4}).observe(w)}
 })();
 </script>
 <noscript><style>html.js .rv{opacity:1;transform:none}.ck li{color:var(--text)}.ckf{opacity:1;transform:none}.stamp{opacity:.92;transform:rotate(-10deg)}</style></noscript>

@@ -620,6 +620,7 @@ a{color:inherit;text-decoration:none}
         if(!res.ok)throw new Error(res.status);
       }
       document.getElementById('inqBody').hidden=true;document.getElementById('inqDone').hidden=false;
+      setTimeout(function(){location.href='/thanks/'},400); /* 메타 URL 맞춤전환용 땡큐페이지 */
     }catch(err){
       msg.textContent='전송에 실패했습니다. 잠시 후 다시 시도하거나 전화로 문의해 주세요.';msg.className='msg err';
       btn.disabled=false;btn.textContent='문의 남기기';
